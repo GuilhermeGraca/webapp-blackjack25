@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    font-size: 1.5rem;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.8));
+}
+
+h5, h4, h3, h2, h1 {
+    font-family: "Oswald", sans-serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2)
+    
+}
+p, btn{
+    font-family: "PT Sans", sans-serif;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2)
+}
+
+
+.linha {
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 5px;
+}
+
+.card {
+    width: 100px;
+    height: 150px;
+    margin: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px; 
+    transition: transform 0.2s, box-shadow 0.3s; 
+}
+
+.card:hover {
+    transform: scale(1.05); /* zoom  */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); /* Sombra mais intensa*/
+}
+
+.btn {
+    padding: 10px 20px; 
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+    font-size: 1.60rem;
+    transition: box-shadow 0.3s; 
+
+}
+
+.btn:hover{
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4)
+}
+
+
+
+#game_status {
+    font-weight: bold;
+    font-family: "PT Sans", sans-serif;
+}
+
+#sec_debug {
+    background-color: #e9ecef; 
+    padding: 20px; 
+    border-radius: 5px; 
+    margin: 30px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);   
+    font-family: "PT Sans", sans-serif;
+    overflow-y: auto; /* dasaparece o texto q dá overflow para fora da caixa*/
+    white-space: pre-wrap; /* mantém a formatação do texto */
+}
+
+
