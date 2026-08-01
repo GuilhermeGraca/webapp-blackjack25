@@ -51,7 +51,10 @@
 ## About The Project
 
 <div align="center">
-  <video src="https://github.com/GuilhermeGraca/WebApp-BlackJack/raw/main/preview/bjpreviewvideo.mp4" controls="controls" style="max-width: 100%; border-radius: 8px;"></video>
+
+
+https://github.com/user-attachments/assets/b28e6fc6-eb09-453c-aead-7c9dc617bfe0
+
   <br />
   <p align="center">
     <em>If the embedded video above is not displaying correctly, <a href="https://github.com/GuilhermeGraca/WebApp-BlackJack/raw/main/preview/bjpreviewvideo.mp4"><strong>click here to watch/download the video demo »</strong></a></em>
