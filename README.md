@@ -3,7 +3,7 @@
 <!-- PROJECT LOGO & HEADER -->
 <br />
 <div align="center">
-  <a href="https://github.com/GuilhermeGraca/WebApp-BlackJack">
+  <a href="https://github.com/GuilhermeGraca/webapp-blackjack25">
     <img src="preview/logo.png" alt="Project Logo" width="100" height="100" style="border-radius: 8px; object-fit: cover;">
   </a>
   <h3 align="center">WebApp BlackJack 25</h3>
@@ -14,9 +14,9 @@
     <a href="#about-the-project"><strong>Explore the Documentation »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/GuilhermeGraca/WebApp-BlackJack/issues">Report Bug</a>
+    <a href="https://github.com/GuilhermeGraca/webapp-blackjack25/issues">Report Bug</a>
     &middot;
-    <a href="https://github.com/GuilhermeGraca/WebApp-BlackJack/issues">Request Feature</a>
+    <a href="https://github.com/GuilhermeGraca/webapp-blackjack25/issues">Request Feature</a>
   </p>
 </div>
 
@@ -57,7 +57,7 @@ https://github.com/user-attachments/assets/b28e6fc6-eb09-453c-aead-7c9dc617bfe0
 
   <br />
   <p align="center">
-    <em>If the embedded video above is not displaying correctly, <a href="https://github.com/GuilhermeGraca/WebApp-BlackJack/raw/main/preview/bjpreviewvideo.mp4"><strong>click here to watch/download the video demo »</strong></a></em>
+    <em>If the embedded video above is not displaying correctly, <a href="https://github.com/GuilhermeGraca/webapp-blackjack25/raw/main/preview/bjpreviewvideo.mp4"><strong>click here to watch/download the video demo »</strong></a></em>
   </p>
 </div>
 <br />
@@ -119,11 +119,11 @@ Follow these instructions to set up a local copy of the project on your machine.
 
 1. **Clone the repository**:
    ```sh
-   git clone https://github.com/GuilhermeGraca/WebApp-BlackJack.git
+   git clone https://github.com/GuilhermeGraca/webapp-blackjack25.git
    ```
 2. **Navigate to the project folder**:
    ```sh
-   cd WebApp-BlackJack
+   cd webapp-blackjack25
    ```
 3. **Run the application**:
    * Open the `blackjack/blackjack_oop.html` file directly in your web browser.
@@ -152,7 +152,7 @@ Guilherme Graça
 
 * LinkedIn: [https://www.linkedin.com/in/guilherme-graça](https://www.linkedin.com/in/guilherme-graça)
 * GitHub: [https://github.com/GuilhermeGraca](https://github.com/GuilhermeGraca)
-* Project Link: [https://github.com/GuilhermeGraca/WebApp-BlackJack](https://github.com/GuilhermeGraca/WebApp-BlackJack)
+* Project Link: [https://github.com/GuilhermeGraca/webapp-blackjack25](https://github.com/GuilhermeGraca/webapp-blackjack25)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
